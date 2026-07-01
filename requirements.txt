@@ -1,0 +1,20 @@
+# Core Telegram bot framework (with job-queue / APScheduler support)
+python-telegram-bot[job-queue]==22.6
+
+# Async HTTP client for fetching config sources
+aiohttp==3.13.5
+
+# Async SQLite driver
+aiosqlite==0.20.0
+
+# Async DNS resolver — replaces blocking socket.gethostbyname (fix [24])
+# Uses c-ares under the hood: non-blocking, no thread-pool slots consumed
+aiodns==3.2.0
+
+# GeoIP2 country detection (optional — works without the .mmdb file)
+geoip2==4.8.0
+
+# Retry logic with exponential back-off
+tenacity==9.0.0
+
+# pytz REMOVED — replaced by Python 3.9+ built-in zoneinfo
